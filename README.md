@@ -43,7 +43,7 @@ MYSQL_HOST=localhost MYSQL_USER=root MYSQL_PASSWORD=pw MYSQL_DATABASE=your_db \
 ```ts
 import express from "express";
 import mysql from "mysql2/promise";
-import { createServerAdapterRouter } from "@2dis/server-adapter";
+import { createServerAdapterRouter } from "@chemilk02/server-adapter";
 
 const pool = mysql.createPool({ host: "localhost", user: "root", password: "pw", database: "your_db" });
 const app = express();
@@ -55,7 +55,7 @@ app.listen(3000);
 ### 4. React 앱에서 캔버스 사용
 
 ```tsx
-import { InfiniteCanvas2D } from "@2dis/react-canvas";
+import { InfiniteCanvas2D } from "@chemilk02/react-canvas";
 
 function Feed({ userId, sessionId }: { userId: string; sessionId: string }) {
   const [initial, setInitial] = useState<{ x: number; y: number } | null>(null);

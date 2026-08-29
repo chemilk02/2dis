@@ -1,5 +1,5 @@
 import { createHash } from "crypto";
-import type { EmbeddingColumnConfig } from "@2dis/shared";
+import type { EmbeddingColumnConfig } from "@chemilk02/shared";
 
 /**
  * 임베딩 대상 컬럼 값들을 순서 고정 후 해시화한다.

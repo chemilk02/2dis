@@ -1,4 +1,4 @@
-import type { EmbeddingConfig } from "@2dis/shared";
+import type { EmbeddingConfig } from "@chemilk02/shared";
 import type { EmbeddingProvider } from "./EmbeddingProvider";
 import { concatText, weightedVectorAverage } from "../merge";
 

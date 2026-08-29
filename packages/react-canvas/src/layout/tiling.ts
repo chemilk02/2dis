@@ -1,4 +1,4 @@
-import type { BoundingBox } from "@2dis/shared";
+import type { BoundingBox } from "@chemilk02/shared";
 import type { Viewport, TileKey } from "../types";
 
 /** 화면 밖 한 겹을 미리 로드해 패닝 중 빈 화면이 보이지 않게 한다. */

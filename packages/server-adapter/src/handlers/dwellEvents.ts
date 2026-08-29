@@ -1,5 +1,5 @@
 import type { Pool } from "mysql2/promise";
-import type { DwellEvent, DwellEventBatch } from "@2dis/shared";
+import type { DwellEvent, DwellEventBatch } from "@chemilk02/shared";
 
 const MIN_VALID_DWELL_MS = 300;
 const DECAY_HALF_LIFE_SECONDS = 60 * 60 * 24 * 14; // 14일 (03-db-requirements.md 5절)

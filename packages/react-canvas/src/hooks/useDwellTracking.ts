@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef } from "react";
-import type { DwellEvent, DwellEventBatch } from "@2dis/shared";
+import type { DwellEvent, DwellEventBatch } from "@chemilk02/shared";
 
 export interface UseDwellTrackingOptions {
   userId: string;

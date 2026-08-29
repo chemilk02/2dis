@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import type { Post } from "@2dis/shared";
+import type { Post } from "@chemilk02/shared";
 import type { PositionedPost } from "./layout/overlapAvoidance";
 import type { Viewport } from "./types";
 

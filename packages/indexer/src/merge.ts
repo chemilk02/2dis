@@ -1,4 +1,4 @@
-import type { EmbeddingColumnConfig } from "@2dis/shared";
+import type { EmbeddingColumnConfig } from "@chemilk02/shared";
 
 /**
  * FR-1.2 concat_text: 선택된 컬럼 텍스트를 순서대로 이어붙여 단일 임베딩 호출 1회로 처리한다.

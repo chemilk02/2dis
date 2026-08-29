@@ -1,5 +1,5 @@
 import type { Pool, RowDataPacket } from "mysql2/promise";
-import type { EmbeddingConfig } from "@2dis/shared";
+import type { EmbeddingConfig } from "@chemilk02/shared";
 
 export interface CandidateRow extends RowDataPacket {
   id: string;

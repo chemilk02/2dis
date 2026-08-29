@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import type { EmbeddingConfig } from "@2dis/shared";
+import type { EmbeddingConfig } from "@chemilk02/shared";
 import { embedRows } from "../src/embedding/embedRows";
 import type { EmbeddingProvider } from "../src/embedding/EmbeddingProvider";
 

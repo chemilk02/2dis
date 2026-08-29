@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import type { Post } from "@2dis/shared";
+import type { Post } from "@chemilk02/shared";
 import type { FetchTileFn, Viewport } from "../types";
 import { computeVisibleTileKeys, tileKeyToId, tileKeyToBoundingBox } from "../layout/tiling";
 

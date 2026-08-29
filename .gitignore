@@ -6,3 +6,7 @@ dist/
 
 # astrantis 실제 DB에 연동되는 로컬 검증용 데모 앱 — 공개 저장소에는 올리지 않는다.
 /apps/
+
+# 로컬 Claude Code 세션 상태
+/.claude/
+.npmrc

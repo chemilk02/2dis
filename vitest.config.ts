@@ -4,7 +4,7 @@ import path from "path";
 export default defineConfig({
   resolve: {
     alias: {
-      "@2dis/shared": path.resolve(__dirname, "packages/shared/src/index.ts"),
+      "@chemilk02/shared": path.resolve(__dirname, "packages/shared/src/index.ts"),
     },
   },
   test: {

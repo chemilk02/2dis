@@ -1,5 +1,5 @@
 import type { Pool, RowDataPacket } from "mysql2/promise";
-import type { InitialViewportResponse } from "@2dis/shared";
+import type { InitialViewportResponse } from "@chemilk02/shared";
 import { sampleByAffinity } from "../sampling/affinitySampler";
 
 interface AffinityRow extends RowDataPacket {

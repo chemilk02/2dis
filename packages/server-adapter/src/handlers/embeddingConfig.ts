@@ -1,5 +1,5 @@
 import type { Pool, RowDataPacket, ResultSetHeader } from "mysql2/promise";
-import type { EmbeddingConfig, EmbeddingMode, MergeStrategy } from "@2dis/shared";
+import type { EmbeddingConfig, EmbeddingMode, MergeStrategy } from "@chemilk02/shared";
 
 interface ConfigRow extends RowDataPacket {
   config_version: number;

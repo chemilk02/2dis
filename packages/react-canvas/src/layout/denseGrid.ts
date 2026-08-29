@@ -1,4 +1,4 @@
-import type { Post } from "@2dis/shared";
+import type { Post } from "@chemilk02/shared";
 
 export interface GridAssignment {
   id: string;

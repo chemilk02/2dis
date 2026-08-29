@@ -1,8 +1,21 @@
 {
-  "name": "@2dis/shared",
+  "name": "@chemilk02/shared",
   "version": "0.1.0",
+  "description": "Shared types for the 2dis 2D infinite-scroll post viewer (Post, EmbeddingConfig, DwellEvent, ...).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chemilk02/2dis.git",
+    "directory": "packages/shared"
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit"

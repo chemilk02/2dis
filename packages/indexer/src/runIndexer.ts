@@ -1,5 +1,5 @@
 import type { Pool } from "mysql2/promise";
-import type { EmbeddingConfig } from "@2dis/shared";
+import type { EmbeddingConfig } from "@chemilk02/shared";
 import type { EmbeddingProvider } from "./embedding/EmbeddingProvider";
 import { embedRows, type PostRow } from "./embedding/embedRows";
 import { computeContentHash } from "./hashing";

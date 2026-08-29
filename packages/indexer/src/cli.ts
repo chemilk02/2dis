@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { STANDARD_EMBEDDING_CONFIG } from "@2dis/shared";
+import { STANDARD_EMBEDDING_CONFIG } from "@chemilk02/shared";
 import { createPool } from "./db/mysql";
 import { KureV1Provider } from "./embedding/providers/KureV1Provider";
 import { FileVectorCache } from "./cache/FileVectorCache";

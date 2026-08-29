@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import type { BoundingBox, DwellEventBatch, Post, PostsTileResponse } from "@2dis/shared";
+import type { BoundingBox, DwellEventBatch, Post, PostsTileResponse } from "@chemilk02/shared";
 
 export interface Viewport {
   centerX: number;

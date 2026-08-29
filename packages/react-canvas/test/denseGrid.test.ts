@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { assignDenseGrid } from "../src/layout/denseGrid";
-import type { Post } from "@2dis/shared";
+import type { Post } from "@chemilk02/shared";
 
 function makePost(id: string, x: number, y: number): Post {
   return { id, x, y, title: id, positionVersion: 1 };

@@ -1,5 +1,5 @@
 import type { Pool, RowDataPacket } from "mysql2/promise";
-import type { BoundingBox, Post, PostsTileResponse } from "@2dis/shared";
+import type { BoundingBox, Post, PostsTileResponse } from "@chemilk02/shared";
 import { assertValidBounds, boundingBoxToPolygonWkt } from "../bbox";
 
 const DEFAULT_LIMIT = 200;

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import type { Post } from "@2dis/shared";
+import type { Post } from "@chemilk02/shared";
 import type { InfiniteCanvas2DProps } from "./types";
 import type { PositionedPost } from "./layout/overlapAvoidance";
 import { useGridNavigation } from "./hooks/useGridNavigation";

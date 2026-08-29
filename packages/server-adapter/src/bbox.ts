@@ -1,4 +1,4 @@
-import type { BoundingBox } from "@2dis/shared";
+import type { BoundingBox } from "@chemilk02/shared";
 
 export class InvalidBoundsError extends Error {}
 
